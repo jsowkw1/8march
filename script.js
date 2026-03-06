@@ -31,7 +31,7 @@ function createLove(){
 
 const love = document.createElement("span")
 
-love.innerText = "Сені сүйем ❤️"
+love.innerText = "❤️"
 
 love.style.left = Math.random() * window.innerWidth + "px"
 
